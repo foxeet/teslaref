@@ -272,6 +272,14 @@ code {
     background: var(--color-warn-bg);
     border-left: 4px solid var(--color-warn-border);
 }
+.callout-highlight {
+    background: linear-gradient(135deg, rgba(204, 0, 0, 0.06), rgba(204, 0, 0, 0.02));
+    border: 1px solid rgba(204, 0, 0, 0.2);
+    border-left: 4px solid var(--color-primary);
+    padding: 20px 22px;
+}
+.callout-highlight p { margin: 0 0 14px; font-size: 15.5px; }
+.callout-highlight .btn { margin-top: 4px; }
 
 /* ---------- Steps ---------- */
 .steps {
